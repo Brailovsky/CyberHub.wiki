@@ -2,8 +2,8 @@
 | Commands  | Description |
 | ------------- | ------------- |
 | cd  | Change directory  |
-| cd ..  | Content Cell  |
-| cd /  | Content Cell  |
+| cd ..  | -  |
+| cd /  | -  |
 | ls  | List files and directories  |
 | ls -l  | Display detailed information about the file, including the permissions  |
 | pwd  | Print working directory  |
