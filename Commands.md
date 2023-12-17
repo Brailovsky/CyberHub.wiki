@@ -6,9 +6,10 @@
 | cd /  | Content Cell  |
 | ls  | List files and directories  |
 | ls -l  | Display detailed information about the file, including the permissions  |
+| pwd  | Print working directory  |
 
 
-
+# File Operations:
 
 
 | Commands List  | Description |
@@ -23,7 +24,7 @@
 | man  | Content Cell  |
 
 
-| pwd  | Content Cell  |
+
 | whoami | Content Cell  |
 | uname  | Content Cell  |
 | touch | Content Cell  |
