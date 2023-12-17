@@ -1,3 +1,16 @@
+# Navigation:
+| Commands List  | Description |
+| ------------- | ------------- |
+| cd  | Change directory  |
+| cd ..  | Content Cell  |
+| cd /  | Content Cell  |
+| ls  | List files and directories  |
+| ls -l  | Display detailed information about the file, including the permissions  |
+
+
+
+
+
 | Commands List  | Description |
 | ------------- | ------------- |
 | cd..  | Content Cell  |
@@ -8,8 +21,8 @@
 | su | Content Cell  |
 | sudo  | Content Cell  |
 | man  | Content Cell  |
-| ls  | Content Cell  |
-| ls -l  | This command will display detailed information about the file, including the permissions.  |
+
+
 | pwd  | Content Cell  |
 | whoami | Content Cell  |
 | uname  | Content Cell  |
