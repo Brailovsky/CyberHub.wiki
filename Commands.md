@@ -29,17 +29,12 @@
 
 
 
-| Commands List  | Description |
-| ------------- | ------------- |
-
-| cat  | Content Cell  |
-| head  | Content Cell  |
-| tail  | Content Cell  |
-| su | Content Cell  |
-| sudo  | Content Cell  |
-| man  | Content Cell  |
 
 
-
-| whoami | Content Cell  |
-| uname  | Content Cell  |
+ head  
+| tail
+| su 
+| sudo 
+| man 
+| whoami 
+| uname  
