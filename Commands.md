@@ -23,7 +23,7 @@
 | Commands  | Description |
 | ------------- | ------------- |
 | cat  | Concatenate and display the content of files  |
-| 'more' or 'less'  | Display content one screen at a time  |
+| **more** or **less**  | Display content one screen at a time  |
 | nano | Text editors for file editing  |
 
 
