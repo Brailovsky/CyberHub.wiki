@@ -19,6 +19,14 @@
 | mkdir  | Create a new directory  |
 
 
+# Viewing and Editing Files:
+| Commands  | Description |
+| ------------- | ------------- |
+| cat  | Concatenate and display the content of files  |
+| 'more' or 'less'  | Display content one screen at a time  |
+| nano | Text editors for file editing  |
+
+
 
 
 | Commands List  | Description |
