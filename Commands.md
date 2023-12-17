@@ -1,5 +1,5 @@
 # Navigation:
-| Commands List  | Description |
+| Commands  | Description |
 | ------------- | ------------- |
 | cd  | Change directory  |
 | cd ..  | Content Cell  |
@@ -10,12 +10,20 @@
 
 
 # File Operations:
+| Commands  | Description |
+| ------------- | ------------- |
+| cp  | Copy files/directories  |
+| mv  | Move files/directories  |
+| rm  | Remove/delete files or directories  |
+| touch  |  Create an empty file  |
+| mkdir  | Create a new directory  |
+
+
 
 
 | Commands List  | Description |
 | ------------- | ------------- |
-| cd..  | Content Cell  |
-| cd /  | Content Cell  |
+
 | cat  | Content Cell  |
 | head  | Content Cell  |
 | tail  | Content Cell  |
@@ -27,8 +35,3 @@
 
 | whoami | Content Cell  |
 | uname  | Content Cell  |
-| touch | Content Cell  |
-| mkdir  | Content Cell  |
-| rm  | Content Cell  |
-| cp  | Content Cell  |
-| mv  | Content Cell  |
